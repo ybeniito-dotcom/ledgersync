@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & Environment
+.env
+
+# Generated Data (synthetic invoices, CSVs)
+data/
+
+# Node.js (for teammate's frontend & api)
+node_modules/
